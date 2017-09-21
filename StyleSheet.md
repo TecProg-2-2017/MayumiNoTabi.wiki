@@ -383,6 +383,7 @@ Wrong example:
 ```
 Right example:
 ```cpp
+    // One significant comment
     int Function () {
         return 0;
     }
