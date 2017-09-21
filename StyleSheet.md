@@ -372,6 +372,7 @@ Wrong example:
 
 Wrong example:
 ```cpp
+    /* What's the difference between me and you? */
     int Function () {
         return 0;
     }
@@ -388,7 +389,6 @@ Right example:
     
     // This is a right example of comment
     // Another right example
-     
     int Function () {
         return 0;
     }
