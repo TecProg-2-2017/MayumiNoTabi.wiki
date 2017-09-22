@@ -1,3 +1,7 @@
+
+
+![MayumiNoTabi Gama](https://i.imgur.com/6jUMhSy.png?1)
+
 ## Team Members
 
 || Name                  | E-mail                     | Github              |
