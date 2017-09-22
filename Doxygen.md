@@ -76,18 +76,18 @@
 <h2>Configuration File Example </h2>
 
 ```cpp
-# A rqui vo de c o nf i g u r a c a o Doxygen
-PROJECT_NAME = " LmaTimer : t ime r−cpp "
+# Arquivo de configuracao Doxygen
+PROJECT_NAME = " LmaTimer : timer−cpp "
 PROJECT_NUMBER = 0.9
-OUTPUT_DIRECTORY = / home / axpavim / exemplos−t reinamento / t im e r−cpp / doc /
-OUTPUT_LANGUAGE = E n g l i s h
+OUTPUT_DIRECTORY = / home / axpavim / exemplos−treinamento / timer−cpp / doc /
+OUTPUT_LANGUAGE = English
 FULL_PATH_NAMES = YES
-STRIP_FROM_PATH = / home / axpavim / exemplos−t reinamento / t im e r−cpp /
-INPUT = / home / axpavim / exemplos−t reinamento / t im e r−cpp
+STRIP_FROM_PATH = / home / axpavim / exemplos−treinamento / timer−cpp /
+INPUT = / home / axpavim / exemplos−treinamento / timer−cpp
 FILE_PATTERNS = ∗. c \
 ∗. cc \
 ∗. cpp \
-∗. j a v a \
+∗. java \
 ∗. h \
 ∗. hpp \
 ∗. cs \
