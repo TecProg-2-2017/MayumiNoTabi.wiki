@@ -1,5 +1,3 @@
-![]()
-
 ## Team Members
 
 || Name                  | E-mail                     | Github              |
