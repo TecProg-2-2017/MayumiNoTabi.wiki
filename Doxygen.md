@@ -4,6 +4,7 @@
 # Summary
 
 - [*1. Introduction*](#introduction) 
+- [*3. Installing Doxygen*](#installing)
 - [*2. Documenting the source code with Doxygen*](#documentation)
 - [*3. Use and configuration of a Doxygen project*](#use-configuration)
 
@@ -14,6 +15,12 @@
 * Facilitate reuse and maintenance of source code
 * Provide professional library documentation for software users
 * Contribute to knowledge management
+
+<h2 name="installing"> Installing </h2>
+
+    $ sudo apt-get install doxygen
+    $ sudo apt-get install doxygen-gui 
+ 
 
 <h2> What's Doxygen? </h2>
 
@@ -71,7 +78,7 @@
 <h2> Doxygen on the Command Line</h2>
 
 * ```$ doxygen --help```: Show a guide for the user. It contais some commands.
-* ```$ doxygen wizard```: Displays a window that facilitates interaction with Doxygen features
+* ```$ doxywizard```: Displays a window that facilitates interaction with Doxygen features
 
 <h2>Configuration File Example </h2>
 
