@@ -370,29 +370,55 @@ Wrong example:
 - All comments must be indented with the code 
 - All comments must be written in English
 
-Wrong example:
+<p align="justify">Because of the integration with Doxygen, all comments must follow these styles:</p>
+
 ```cpp
-    /* What's the difference between me and you? */
-    int Function () {
-        return 0;
-    }
-       //Here's a wrong example of commentary because is overcomes the stipulated maximum number of characters!
-    int Function () {
-        return 0;
-    }
-```
-Right example:
-```cpp
-    // One significant comment
-    int Function () {
-        return 0;
-    }
-    
-    // This is a right example of comment
-    // Another right example
-    int Function () {
-        return 0;
-    }
+
+document headers
+/*!
+ *  \file File foo.cpp
+ *  \brief Implementation of all Foo class methods
+ *
+ *  This file has the implementation of Foo class
+ *
+ *  \sa foo.hpp
+ */
+
+constructor/destructor
+//! A constructor.
+  /*!
+   This is a constructor method of Foo class
+  */
+
+Foo::Foo(int bar) {
+
+}
+
+//! A destructor.
+  /*!
+  This is a destructor method of Foo class
+  */
+  
+Foo::~Foo() {
+
+}
+
+other methods
+/*!
+	@fn       void Foo::foo (int bar)
+	@brief    Some brief description
+	@param    int bar
+	@return   void
+	@warning  some warnings
+*/
+
+void Foo::foo(int bar) {
+  some classic foo bar code
+}
+
+variable declarations
+
+int i = 0;  //!< This is not a nice name for a variable
 ```
 
 <h1 name="controlStructures"> 4. Control Structures
