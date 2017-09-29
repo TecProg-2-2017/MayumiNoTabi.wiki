@@ -5,5 +5,5 @@
 
 ## Técnicas aplicadas
 
-- Nomes significativos de variáveis
--  
+- Nomes significativos de variáveis;
+- Utiização de ferramentas de análise estática;
