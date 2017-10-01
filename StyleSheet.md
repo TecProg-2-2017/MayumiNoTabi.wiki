@@ -560,7 +560,7 @@ Wrong example:
 ```
 Right example:
 ```cpp
-     int ClassName::Routine(
+     int ClassName::routine(
         int parameter_one,
         int parameter_two){
             return 0;
