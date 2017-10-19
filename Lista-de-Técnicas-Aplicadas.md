@@ -1,0 +1,37 @@
+### Lista de Técnicas Aplicadas
+
+- [x] Estilo e Design
+- [ ] Não codificar com pressa
+- [ ] Não acredite em ninguém
+- [ ] Priorizar a clareza ao invés da concisão
+- [ ] Não deixe os outros mexerem onde não devem
+- [x] Compilar com todos os Warnings ligados
+- [x] Use Ferramentas de Análise Estática
+- [ ] Use estruturas de dados seguras
+- [ ] Verifique todos os valores de retorno
+- [ ] Manipule recursos com cuidado
+- [x] Inicialize todas as variáveis ao declarar
+- [ ] Declare variáveis o mais tarde possível
+- [ ] Use construções e recursos padrões da linguagem
+- [ ] Use um sistema de logging
+- [ ] Faça conversão de tipos com cuidado
+- [x] Comportamento Default
+- [ ] Siga o idioma da linguagem
+- [ ] Verifique os limites numéricos
+- [ ] Use constantes
+- [ ] Código simples e boa apresentação
+- [x] Escolher nomes significativos
+- [ ] Decomposição em funções atômicas
+- [ ] Tipos descritivos
+- [ ] Utilização de Marcadores
+- [ ] Ênfase para código mais importante
+- [ ] Agrupamento de informações relacionadas (parágrafos de função)
+- [x] Utilização de cabeçalho de arquivo (HEADERS)
+- [ ] Tratamento de erros apropriado
+- [x] Comentar linhas individuais
+- [x] Comentar parágrafos
+- [x] Comentar declaração de variável
+- [x] Comentar estruturas de controle
+- [x] Comentar rotinas
+- [x] Comentar classes, arquivos e programas (API)
+- [x] Assertivas
