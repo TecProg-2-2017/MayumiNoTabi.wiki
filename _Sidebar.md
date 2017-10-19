@@ -2,9 +2,9 @@
 - #### [[Branch and Commit Policy]]
 - #### [[StyleSheet]]
 - #### [[Doxygen]]
+- #### [[Lista de Técnicas Aplicadas]]
 ----
 ## Iterações
-
 - #### [[Iteração 2]]
 - #### [[Iteração 3]]
 - #### [[Iteração 4]]
