@@ -41,7 +41,7 @@
 
 [*7. Good practices*](#goodPractices)
 
-[*8. Logging*](#logging)
+[*8. Logging*](#8-logging)
 
  
 
