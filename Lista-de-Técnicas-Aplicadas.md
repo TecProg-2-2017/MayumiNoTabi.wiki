@@ -5,7 +5,7 @@
 - [ ] Não acredite em ninguém
 - [ ] Priorizar a clareza ao invés da concisão
 - [ ] Não deixe os outros mexerem onde não devem
-- [x] Compilar com todos os Warnings ligados
+- [ ] Compilar com todos os Warnings ligados
 - [x] Use Ferramentas de Análise Estática
 - [ ] Use estruturas de dados seguras
 - [ ] Verifique todos os valores de retorno
