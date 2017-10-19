@@ -607,11 +607,35 @@ if (number_players = 0)
     Return 0;
 ```
 
-#8. Logging
+# 8. Logging
+
+For a better debugging, logging must be implemented in every method.
+
+*Usage:*
 ```cpp
-  // Debugging log
-  #define LOG_METHOD_START(complete_name_of_the_method) std::cout << "--> " << complete_name_of_the_method << std::endl;
-  #define LOG_METHOD_CLOSE(complete_name_of_the_method, return_value) std::cout << "<-- " << complete_name_of_the_method << " returned:" << return_value << std::endl;
-  #define LOG_VARIABLE(var_name, var_value) std::cout << var_name << ": " << var_value << std::endl;
-  #define LOG_MSG(message) std::cout << message << std::endl;
+  int ClassName::foo(int bar=99) {
+    LOG_METHOD_START(ClassName::foo);         // output: --> ClassName::foo
+    LOG_VARIABLE("bar", bar);                 // output: bar: 99
+    
+    // Some code
+    LOG_MSG("some message for the record");  // output: some message for the record
+
+    // More code
+    returning_var = 323443;    
+
+    LOG_METHOD_CLOSE(ClassName::foo, returning_var);  // output: <-- ClassName::foo returned: 323443
+    return returning_var;
+  }
+
+```
+Calling:
+
+```cpp
+  // Debugging log is implemmented in common.hpp due to the class 
+  // be called in every other classes
+  
+  LOG_METHOD_START(complete_name_of_the_method);
+  LOG_METHOD_CLOSE(complete_name_of_the_method, return_value);
+  LOG_VARIABLE(var_name, var_value);
+  LOG_MSG(message);
 ```
