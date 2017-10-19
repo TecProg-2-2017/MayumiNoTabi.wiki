@@ -41,6 +41,8 @@
 
 [*7. Good practices*](#goodPractices)
 
+[*8. Logging*](#logging)
+
  
 
 <h1 name="introduction"> 1. Introduction
@@ -603,4 +605,13 @@ Wrong example:
 ```cpp
 if (number_players = 0)
     Return 0;
+```
+
+#8. Logging
+```cpp
+  // Debugging log
+  #define LOG_METHOD_START(complete_name_of_the_method) std::cout << "--> " << complete_name_of_the_method << std::endl;
+  #define LOG_METHOD_CLOSE(complete_name_of_the_method, return_value) std::cout << "<-- " << complete_name_of_the_method << " returned:" << return_value << std::endl;
+  #define LOG_VARIABLE(var_name, var_value) std::cout << var_name << ": " << var_value << std::endl;
+  #define LOG_MSG(message) std::cout << message << std::endl;
 ```
