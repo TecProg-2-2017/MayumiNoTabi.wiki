@@ -6,4 +6,4 @@
 ## Técnicas aplicadas
 
 - Assert
-- Sistema de Loging
+- Sistema de Logging
